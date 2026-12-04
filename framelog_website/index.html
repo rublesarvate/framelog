@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FRAMELOG by Shailesh Sarvate — a collection of moments, frozen in time. Explore photographs and the stories behind every frame.">
+<meta name="theme-color" content="#101b24">
+<title>FRAMELOG by Shailesh Sarvate — Every Frame Has a Story</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101b24;--panel:#172936;--panel2:#203846;--text:#edf7fa;--muted:#a9c0ca;--dim:#78909b;--line:#294653;--accent:#9fe7f2;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:14px}button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.shell{max-width:1440px;margin:auto;padding:0 5.2%}.topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:rgba(16,27,36,.94);backdrop-filter:blur(16px);z-index:20;padding:0 5.2%}.brand{font-size:19px;font-weight:700;letter-spacing:.19em}.brand span{color:var(--accent)}.brand-byline{display:block;font-size:8px;font-weight:500;letter-spacing:.2em;color:var(--muted);margin-top:4px}.footer-by{display:inline-block;color:var(--accent);font-size:9px;font-weight:500;letter-spacing:.14em;margin-left:8px;vertical-align:middle}.nav{display:flex;gap:32px;align-items:center;color:#c2d5dc;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.nav a:hover,.nav button:hover{color:var(--accent)}.nav button{background:none;border:0;color:inherit;text-transform:inherit;letter-spacing:inherit}.admin-pill{border:1px solid #477b8c!important;padding:10px 15px;color:var(--accent)!important}.menu-btn{display:none;background:none;color:var(--text);border:0;font-size:22px}
+.hero{background:radial-gradient(ellipse at 88% 22%,rgba(92,190,215,.13),transparent 38%),radial-gradient(ellipse at 8% 78%,rgba(116,151,230,.10),transparent 34%);min-height:410px;display:grid;grid-template-columns:1fr;gap:5%;align-items:center;padding-top:66px;padding-bottom:76px}.eyebrow{font-size:10px;letter-spacing:.24em;color:var(--accent);text-transform:uppercase}.hero h1{font:500 clamp(48px,6vw,82px)/1.04 var(--serif);letter-spacing:-.04em;margin:25px 0 22px;max-width:620px}.hero h1 em{color:var(--accent);font-weight:500}.hero p{color:var(--muted);line-height:1.9;max-width:420px;font-size:14px}.actions{display:flex;gap:13px;margin-top:32px;flex-wrap:wrap}.btn{padding:13px 19px;border:1px solid var(--line);background:transparent;color:var(--text);font-size:11px;letter-spacing:.12em;text-transform:uppercase;transition:.25s}.btn.primary{background:var(--accent);border-color:var(--accent);color:#10232d;box-shadow:0 8px 24px rgba(96,201,220,.14)}.btn:hover{transform:translateY(-2px);border-color:var(--accent)}.hero-image{height:390px;position:relative;overflow:hidden;background:#203744}.hero-image img{width:100%;height:100%;object-fit:cover;filter:brightness(.83)}.hero-image:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.65))}.hero-caption{position:absolute;bottom:22px;left:24px;z-index:1;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#eee}
+.section{padding:45px 0 76px;border-top:1px solid var(--line);background:linear-gradient(110deg,rgba(78,153,174,.035),transparent 48%,rgba(103,131,201,.035))}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:28px;gap:20px}.section-head h2{font:500 38px var(--serif);margin:9px 0 0}.section-head p{color:var(--muted);margin:0;font-size:12px}.filters{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:20px 0 25px}.chip{border:1px solid var(--line);background:transparent;color:var(--muted);padding:9px 13px;border-radius:30px;font-size:11px}.chip.active,.chip:hover{border-color:var(--accent);color:var(--accent)}.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.search,.select{background:var(--panel);border:1px solid var(--line);color:var(--text);padding:11px 13px;outline:none;min-width:190px}.select{min-width:150px}.search:focus,.select:focus,input:focus,textarea:focus{border-color:var(--accent)}
+.gallery{columns:4 220px;column-gap:17px}.photo-card{break-inside:avoid;margin:0 0 23px;position:relative;cursor:pointer;display:block}.photo-card .image-wrap{overflow:hidden;background:var(--panel);position:relative}.photo-card img{width:100%;height:auto;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1);min-height:150px;object-fit:cover}.photo-card:hover img{transform:scale(1.035)}.photo-card .meta{padding:12px 2px 0}.photo-card h3{font:500 18px var(--serif);margin:0 0 6px}.photo-card .byline{font-size:10px;color:var(--muted);letter-spacing:.05em}.photo-card .date{color:var(--dim);font-size:10px;margin-left:7px}.empty{border:1px dashed var(--line);padding:55px 20px;text-align:center;color:var(--muted);column-span:all}
+.collections{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.collection{height:220px;position:relative;overflow:hidden;cursor:pointer;background:var(--panel)}.collection-text{height:220px;background:linear-gradient(145deg,rgba(73,145,166,.23),rgba(40,61,105,.18) 55%,#142630);border:1px solid var(--line);padding:20px;transition:border-color .25s}.collection-text:hover{border-color:var(--accent)}.collection-index{font:500 13px var(--serif);color:var(--accent);letter-spacing:.12em}.collection-label{position:absolute;z-index:1;bottom:20px;left:20px;right:16px}.collection-label strong{font:500 23px var(--serif);display:block;margin-bottom:7px}.collection-label small{color:var(--muted);font-size:10px;display:block;line-height:1.5}.collection-label span{display:block;color:var(--accent);font-size:9px;letter-spacing:.12em;margin-top:15px}
+.archive-list{border-top:1px solid var(--line)}.archive-year{display:grid;grid-template-columns:140px 1fr;padding:25px 0;border-bottom:1px solid var(--line)}.archive-year h3{font:500 30px var(--serif);margin:0;color:var(--accent)}.archive-months{display:flex;gap:12px;flex-wrap:wrap}.archive-month{color:var(--muted);border:1px solid var(--line);padding:10px 13px;font-size:11px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.about-grid h2{font:500 42px var(--serif);margin:12px 0}.about-grid p{color:var(--muted);line-height:1.9}.about-note{border-left:1px solid var(--accent);padding:10px 0 10px 25px;font:italic 22px/1.5 var(--serif);color:#c5e5ec}
+footer{border-top:1px solid var(--line);padding:28px 0 38px;color:var(--dim);font-size:11px;display:flex;justify-content:space-between;gap:20px}.footer-brand{color:var(--text);letter-spacing:.17em;font-weight:700}
+.modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.78);backdrop-filter:blur(8px);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}.modal-backdrop.show{display:flex}.modal{background:#172936;border:1px solid var(--line);width:min(950px,100%);max-height:92vh;overflow:auto;position:relative}.modal-close{position:absolute;top:12px;right:14px;background:rgba(0,0,0,.6);border:1px solid #555;color:white;width:36px;height:36px;z-index:2}.detail{display:grid;grid-template-columns:1.2fr .8fr}.detail-image{background:#0d1921;display:flex;align-items:center;justify-content:center;min-height:450px}.detail-image img{width:100%;max-height:78vh;object-fit:contain}.detail-info{padding:45px 32px}.detail-info h2{font:500 34px var(--serif);margin:12px 0}.detail-info p{color:var(--muted);line-height:1.8}.detail-meta{border-top:1px solid var(--line);margin-top:25px}.detail-meta div{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-bottom:1px solid var(--line);font-size:11px}.detail-meta span:first-child{color:var(--dim);text-transform:uppercase;letter-spacing:.08em}.detail-meta span:last-child{text-align:right;color:#e0f0f4}
+.admin-modal{width:min(760px,100%);padding:34px}.admin-modal h2{font:500 32px var(--serif);margin:10px 0}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.field input,.field textarea,.field select{width:100%;background:#101b24;border:1px solid var(--line);color:var(--text);padding:12px;outline:none}.field textarea{min-height:100px;resize:vertical}.field input[type=file]{padding:10px}.form-actions{display:flex;gap:10px;margin-top:20px;justify-content:flex-end}.admin-list{margin-top:25px;border-top:1px solid var(--line)}.admin-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.admin-row img{width:58px;height:48px;object-fit:cover}.admin-row .rowtext{flex:1}.admin-row small{display:block;color:var(--muted);margin-top:4px}.tiny{padding:7px 9px;font-size:9px}.toast{position:fixed;bottom:22px;right:22px;background:var(--accent);color:#10232d;padding:13px 18px;z-index:100;transform:translateY(90px);opacity:0;transition:.3s}.toast.show{transform:translateY(0);opacity:1}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:30px;padding-top:50px}.hero-image{height:330px}.collections{grid-template-columns:repeat(2,1fr)}.detail{grid-template-columns:1fr}.detail-image{min-height:260px}.detail-info{padding:28px}.nav{gap:17px}}
+@media(max-width:620px){.topbar{height:65px}.menu-btn{display:block}.nav{display:none;position:absolute;top:64px;left:0;right:0;background:#172936;padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav.open{display:flex}.hero{padding-top:42px;padding-bottom:48px;min-height:0}.hero h1{font-size:52px}.hero-image{height:260px}.section{padding:35px 0 55px}.section-head{align-items:flex-start;flex-direction:column}.section-head h2{font-size:32px}.gallery{columns:2 145px;column-gap:12px}.photo-card{margin-bottom:16px}.photo-card h3{font-size:16px}.collections{gap:10px}.collection{height:170px}.collection-label{left:12px;bottom:13px}.collection-label strong{font-size:18px}.archive-year{grid-template-columns:75px 1fr}.archive-year h3{font-size:24px}.about-grid{grid-template-columns:1fr;gap:25px}.about-grid h2{font-size:35px}footer{flex-direction:column}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.admin-modal{padding:25px 18px}.detail-info h2{font-size:29px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home">FRAME<span>LOG</span><small class="brand-byline">BY SHAILESH SARVATE</small></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav class="nav" id="nav">
+    <a href="#explore">Explore</a><a href="#collections">Collections</a><a href="#archive">The Archive</a><a href="#about">About</a>
+    <button class="admin-pill" id="adminOpen">Admin / Upload</button>
+  </nav>
+</header>
+<main>
+<div class="shell">
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">A DIGITAL PHOTOGRAPHY ARCHIVE</div>
+    <h1>A collection of moments, <em>frozen in time.</em></h1>
+    <p>Explore photographs, discover perspectives, and experience the stories behind every frame. Every image holds a moment. Every moment has a story.</p>
+    <div class="actions"><a class="btn primary" href="#explore">Explore the gallery ↗</a><a class="btn" href="#collections">Discover collections</a></div>
+  </div>
+</section>
+
+<section class="section" id="explore">
+  <div class="section-head"><div><div class="eyebrow">THE VISUAL JOURNAL</div><h2>Explore the frames.</h2></div><p id="photoCount">A growing collection of perspectives.</p></div>
+  <div class="tools"><input class="search" id="searchInput" placeholder="Search title, photographer, place…" aria-label="Search photographs"><select class="select" id="sortSelect" aria-label="Sort photographs"><option value="newest">Recently uploaded</option><option value="oldest">Oldest uploaded</option><option value="capture-new">Newest captured</option><option value="capture-old">Oldest captured</option><option value="az">Title A–Z</option></select></div>
+  <div class="filters" id="filters"></div>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<section class="section" id="collections">
+  <div class="section-head"><div><div class="eyebrow">CURATED WORLDS</div><h2>Find your perspective.</h2></div><p>Explore by mood, place, and subject.</p></div>
+  <div class="collections" id="collectionGrid"></div>
+</section>
+
+<section class="section" id="archive">
+  <div class="section-head"><div><div class="eyebrow">A TIMELINE OF MOMENTS</div><h2>The archive.</h2></div><p>Browse by the date a photograph was captured.</p></div>
+  <div class="archive-list" id="archiveList"></div>
+</section>
+
+<section class="section" id="about">
+  <div class="about-grid"><div><div class="eyebrow">ABOUT FRAMELOG</div><h2>Not just what you saw.<br><em>What you felt.</em></h2><p>FRAMELOG is a living archive of photographs and the people behind them. It gives every frame a place, a story, and a credit — preserving not only the image, but the moment it came from.</p></div><div class="about-note">“A photograph is a pause in time. A story is what makes it stay.”</div></div>
+</section>
+<footer><div><div class="footer-brand">FRAMELOG <span class="footer-by">BY SHAILESH SARVATE</span></div><div style="margin-top:8px">Every frame has a story.</div></div><div>© <span id="year"></span> FRAMELOG · A DIGITAL PHOTOGRAPHY ARCHIVE</div></footer>
+</div>
+</main>
+
+<div class="modal-backdrop" id="detailBackdrop"><div class="modal"><button class="modal-close" data-close="detailBackdrop">✕</button><div id="detailContent"></div></div></div>
+<div class="modal-backdrop" id="adminBackdrop"><div class="modal admin-modal"><button class="modal-close" data-close="adminBackdrop">✕</button><div class="eyebrow">PRIVATE CONTENT MANAGER · LOCAL DEMO</div><h2>Manage the archive.</h2><p style="color:var(--muted);line-height:1.7">Add a photograph and its story. In this prototype, uploads are stored in this browser only. Connect Supabase before using it as a public multi-user website.</p>
+<form id="uploadForm">
+<div class="form-grid">
+<div class="field full"><label for="imageFile">Photograph *</label><input id="imageFile" type="file" accept="image/jpeg,image/png,image/webp" required></div>
+<div class="field"><label for="title">Photograph title *</label><input id="title" required maxlength="100" placeholder="e.g. The Quiet Coast"></div>
+<div class="field"><label for="photographer">Photographer's name *</label><input id="photographer" required placeholder="Name behind the lens"></div>
+<div class="field full"><label for="description">Description / story *</label><textarea id="description" required placeholder="Tell us what makes this moment worth remembering…"></textarea></div>
+<div class="field"><label for="capturedDate">Date captured *</label><input id="capturedDate" type="date" required></div>
+<div class="field"><label for="capturedTime">Time captured *</label><input id="capturedTime" type="time" required></div>
+<div class="field"><label for="category">Category *</label><select id="category"><option>Nature</option><option>Architecture</option><option>Street Photography</option><option>Travel</option><option>Portraits</option><option>Landscapes</option><option>Wildlife</option><option>Urban Life</option><option>Abstract</option><option>Random Moments</option></select></div>
+<div class="field"><label for="location">Location (optional)</label><input id="location" placeholder="City, country"></div>
+<div class="field"><label for="camera">Camera / device (optional)</label><input id="camera" placeholder="Camera or phone model"></div>
+<div class="field"><label for="status">Publication status</label><select id="status"><option value="published">Publish now</option><option value="draft">Save as draft</option></select></div>
+</div><div class="form-actions"><button type="button" class="btn" data-close="adminBackdrop">Cancel</button><button class="btn primary" type="submit">Save photograph ↗</button></div>
+</form>
+<div class="admin-list" id="adminList"></div>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const categories=["All","Nature","Architecture","Street Photography","Travel","Portraits","Landscapes","Wildlife","Urban Life","Abstract","Random Moments"];
+const demo=[
+{id:"d1",title:"A moment worth keeping",description:"This is the single reference photograph. Replace it with your own photograph and story when you are ready to build the archive.",photographer:"Sample Photographer",date:"2026-12-04",time:"17:30",category:"Nature",location:"Add location",camera:"Add camera / device",image:"https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1100&q=85",published:true}
+]
+let uploads=JSON.parse(localStorage.getItem("framelog_uploads")||"[]");
+let activeCategory="All";
+const allPhotos=()=>[...uploads,...demo];
+const $=id=>document.getElementById(id);
+const escapeHtml=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(msg){$("toast").textContent=msg;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2600)}
+function renderFilters(){$("filters").innerHTML=categories.map(c=>`<button class="chip ${c===activeCategory?"active":""}" data-category="${escapeHtml(c)}">${escapeHtml(c)}</button>`).join("");}
+function renderGallery(){
+ const query=$("searchInput").value.toLowerCase().trim();let list=allPhotos().filter(p=>p.published!==false);
+ if(activeCategory!=="All")list=list.filter(p=>p.category===activeCategory);
+ if(query)list=list.filter(p=>[p.title,p.photographer,p.description,p.category,p.location].join(" ").toLowerCase().includes(query));
+ const sort=$("sortSelect").value;
+ list.sort((a,b)=>sort==="oldest"?a.date.localeCompare(b.date):sort==="capture-new"?b.date.localeCompare(a.date):sort==="capture-old"?a.date.localeCompare(b.date):sort==="az"?a.title.localeCompare(b.title):(b.created||b.date).localeCompare(a.created||a.date));
+ $("photoCount").textContent=`${list.length} ${list.length===1?"photograph":"photographs"} · ${uploads.length} added in this browser`;
+ $("gallery").innerHTML=list.length?list.map(p=>`<article class="photo-card" data-photo="${p.id}"><div class="image-wrap"><img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" loading="lazy" onerror="this.style.opacity='.25';this.alt='Image unavailable'"></div><div class="meta"><h3>${escapeHtml(p.title)}</h3><div class="byline">BY ${escapeHtml(p.photographer)} <span class="date">· ${formatDate(p.date)}</span></div></div></article>`).join(""):`<div class="empty">No photographs found. Try another search or category.</div>`;
+}
+function formatDate(d){if(!d)return "Date not set";const dt=new Date(d+"T12:00:00");return dt.toLocaleDateString("en-US",{day:"2-digit",month:"short",year:"numeric"}).toUpperCase()}
+function renderCollections(){
+ const items=[["Landscapes","Open spaces, changing light, distant horizons."],["Architecture","Shapes, structures, and the details between."],["Nature","The quiet beauty of the living world."],["Travel","Places, passages, and discoveries."]];
+ $("collectionGrid").innerHTML=items.map(([name,desc],i)=>`<div class="collection collection-text" data-collection="${name}"><div class="collection-index">0${i+1}</div><div class="collection-label"><strong>${name}</strong><small>${desc}</small><span>EXPLORE COLLECTION ↗</span></div></div>`).join("");
+}
+function renderArchive(){
+ const list=allPhotos().filter(p=>p.published!==false&&p.date).sort((a,b)=>b.date.localeCompare(a.date));const groups={};
+ list.forEach(p=>{let d=new Date(p.date+"T12:00:00"),y=d.getFullYear(),m=d.toLocaleString("en-US",{month:"long"});groups[y]??={};groups[y][m]??=[];if(!groups[y][m].includes(d.getDate()))groups[y][m].push(d.getDate())});
+ $("archiveList").innerHTML=Object.keys(groups).sort((a,b)=>b-a).map(y=>`<div class="archive-year"><h3>${y}</h3><div class="archive-months">${Object.entries(groups[y]).map(([m,days])=>`<div class="archive-month">${m} · ${days.sort((a,b)=>b-a).map(d=>String(d).padStart(2,"0")).join(" / ")}</div>`).join("")}</div></div>`).join("")||'<div class="empty">Your archive will appear here.</div>';
+}
+function openPhoto(id){
+ const p=allPhotos().find(x=>x.id===id);if(!p)return;
+ $("detailContent").innerHTML=`<div class="detail"><div class="detail-image"><img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}"></div><div class="detail-info"><div class="eyebrow">${escapeHtml(p.category||"PHOTOGRAPH")}</div><h2>${escapeHtml(p.title)}</h2><p>${escapeHtml(p.description)}</p><div class="detail-meta"><div><span>Captured by</span><span>${escapeHtml(p.photographer)}</span></div><div><span>Date captured</span><span>${formatDate(p.date)}</span></div><div><span>Time captured</span><span>${escapeHtml(p.time||"Not provided")}</span></div>${p.location?`<div><span>Location</span><span>${escapeHtml(p.location)}</span></div>`:""}${p.camera?`<div><span>Camera / device</span><span>${escapeHtml(p.camera)}</span></div>`:""}</div><div class="actions"><button class="btn primary" id="sharePhoto">Share frame ↗</button><button class="btn" id="copyPhoto">Copy details</button></div></div></div>`;
+ $("detailBackdrop").classList.add("show");
+ $("sharePhoto").onclick=async()=>{const data={title:p.title,text:`${p.title} — captured by ${p.photographer}`,url:location.href.split("#")[0]+`#photo-${p.id}`};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{await navigator.clipboard.writeText(data.url);toast("Link copied")}};
+ $("copyPhoto").onclick=async()=>{await navigator.clipboard.writeText(`${p.title}\n${p.description}\nCaptured by ${p.photographer}\n${p.date} ${p.time||""}`);toast("Photograph details copied")};
+}
+function renderAdminList(){$("adminList").innerHTML=uploads.length?`<h3 style="font:500 20px var(--serif)">Your uploads (${uploads.length})</h3>`+uploads.map(p=>`<div class="admin-row"><img src="${p.image}" alt=""><div class="rowtext"><strong>${escapeHtml(p.title)}</strong><small>${escapeHtml(p.photographer)} · ${p.published?"Published":"Draft"}</small></div><button class="btn tiny" data-toggle="${p.id}">${p.published?"Unpublish":"Publish"}</button><button class="btn tiny" data-delete="${p.id}">Delete</button></div>`).join(""):"<p style='color:var(--muted);font-size:12px'>No personal uploads yet. Your photographs will appear here.</p>";}
+function openAdmin(){$("adminBackdrop").classList.add("show");renderAdminList()}
+$("adminOpen").onclick=openAdmin;
+$("menuBtn").onclick=()=>$("nav").classList.toggle("open");
+$("nav").querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>$("nav").classList.remove("open")));
+$("filters").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(!b)return;activeCategory=b.dataset.category;renderFilters();renderGallery()});
+$("gallery").addEventListener("click",e=>{const c=e.target.closest("[data-photo]");if(c)openPhoto(c.dataset.photo)});
+$("collectionGrid").addEventListener("click",e=>{const c=e.target.closest("[data-collection]");if(c){activeCategory=c.dataset.collection;renderFilters();renderGallery();location.hash="explore"}});
+$("searchInput").addEventListener("input",renderGallery);$("sortSelect").addEventListener("change",renderGallery);
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>$(b.dataset.close).classList.remove("show"));
+document.querySelectorAll(".modal-backdrop").forEach(b=>b.addEventListener("click",e=>{if(e.target===b)b.classList.remove("show")}));
+$("uploadForm").addEventListener("submit",e=>{
+ e.preventDefault();const file=$("imageFile").files[0];if(!file)return;
+ if(!["image/jpeg","image/png","image/webp"].includes(file.type)){toast("Please choose a JPG, PNG, or WEBP image.");return}
+ if(file.size>5*1024*1024){toast("For this local demo, images must be under 5 MB.");return}
+ const reader=new FileReader();reader.onload=()=>{
+  const p={id:"u"+Date.now(),title:$("title").value.trim(),description:$("description").value.trim(),photographer:$("photographer").value.trim(),date:$("capturedDate").value,time:$("capturedTime").value,category:$("category").value,location:$("location").value.trim(),camera:$("camera").value.trim(),image:reader.result,published:$("status").value==="published",created:new Date().toISOString()};
+  uploads.unshift(p);
+  try{localStorage.setItem("framelog_uploads",JSON.stringify(uploads))}catch(err){uploads.shift();toast("Browser storage is full. Try a smaller image.");return}
+  $("uploadForm").reset();renderAll();renderAdminList();toast(p.published?"Photograph published in this browser.":"Draft saved in this browser.");
+ };reader.readAsDataURL(file);
+});
+$("adminList").addEventListener("click",e=>{
+ const t=e.target.closest("[data-toggle]"),d=e.target.closest("[data-delete]");
+ if(t){const p=uploads.find(x=>x.id===t.dataset.toggle);if(p){p.published=!p.published;localStorage.setItem("framelog_uploads",JSON.stringify(uploads));renderAll();renderAdminList();toast("Publication status updated.")}}
+ if(d&&confirm("Delete this photograph from this browser?")){uploads=uploads.filter(x=>x.id!==d.dataset.delete);localStorage.setItem("framelog_uploads",JSON.stringify(uploads));renderAll();renderAdminList();toast("Photograph deleted.")}
+});
+function renderAll(){renderFilters();renderGallery();renderCollections();renderArchive()}
+$("year").textContent=new Date().getFullYear();renderAll();
+</script>
+</body></html>
